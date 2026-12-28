@@ -1,0 +1,11 @@
+# Cloudflare Pages • static handoff
+
+No hosting account, domain or deployment was changed. Use [Cloudflare’s static Next.js guide](https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-nextjs-site/). Do not use the SSR preset or a Workers adapter.
+
+1. Use a clean checkout and Node 24 LTS with npm ci. The development server (npm run dev) shows all routes, including draft articles and the non-sending form.
+2. Without PUBLIC_RELEASE, npm run build exports educational pages only. It intentionally blocks indexing. Never upload a development directory or use a development server as a public host.
+3. For a reviewed release, complete [client inputs](CLIENT-INFORMATION-REQUIRED.md), set approved and list **every** permitted path without a leading slash in approvedRoutes, including parent hubs, legal pages and referenced destinations. Include calculators if individual tools are enabled. Home is automatic. Use npm run launch to check required values. This does not publish. For blog articles, approve blog and separately mark reviewed posts published with author, reviewer and ISO dates.
+4. Only after sign-off set PUBLIC_RELEASE=true for the release build and audit. GOOGLE_VERIFICATION may contain a supplied Search Console token. Keep preview environments separate. No keys, SMTP or payment settings are required.
+5. Pages project root: repository root. Build command: npm run build && npm run audit. Output: out. No server process, runtime API routes, custom redirects or image service. Upload only that directory. Keep the top-level 404.html and all generated assets. Pages resolves extensionless paths to HTML. Do not add an SPA fallback.
+6. Check /, /learn/investing, an approved nested tool, an unknown URL (404), /manifest.webmanifest, /robots.txt and /sitemap.xml. Inspect canonical host https://nova6.in, crawl permission, social.png, mobile nav, approved contacts and all external portals. Check PageSpeed, Google Rich Results Test and Search Console URL inspection before submitting the sitemap. Verify field Core Web Vitals after sufficient traffic.
+7. Roll back to the previously approved artifact if smoke tests fail. Rebuild after any tariff, content, review or configuration change.

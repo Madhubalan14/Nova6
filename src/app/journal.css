@@ -1,0 +1,158 @@
+.searchRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+.searchRow label {
+  min-width: 0;
+}
+.searchRow svg,
+.share svg {
+  display: inline;
+  vertical-align: middle;
+}
+.share button {
+  color: var(--blue);
+  font-weight: 600;
+}
+article > strong {
+  display: block;
+  margin-top: 28px;
+}
+article > h2 {
+  scroll-margin-top: 20px;
+}
+article p a,
+.inner p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--blue);
+}
+.bar nav button[aria-expanded="true"] {
+  color: var(--blue);
+}
+.bar nav button[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.mega {
+  max-height: calc(100dvh - 95px);
+  overflow: auto;
+}
+@media (min-width: 1151px) and (max-width: 1300px) {
+  .bar nav {
+    gap: 12px;
+  }
+  .bar {
+    font-size: 13px;
+  }
+  .actions {
+    gap: 9px;
+  }
+}
+@media (max-width: 600px) {
+  .searchRow {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .mega {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+.principles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5%;
+  padding-block: 48px;
+}
+.principles svg {
+  color: var(--blue);
+  margin-bottom: 14px;
+}
+.principles p {
+  font-size: 15px;
+  margin: 5px 0;
+}
+.partnership {
+  border-block: 1px solid var(--line);
+}
+body .links > a,
+body .steps > h3 {
+  border-radius: 10px;
+  box-shadow: none;
+}
+body .links > a:hover {
+  box-shadow: 0 8px 24px #25437510;
+}
+body .panel {
+  box-shadow: none;
+}
+body .hero {
+  background: linear-gradient(110deg, var(--base) 15%, var(--soft-blue));
+}
+body .hero .portfolio {
+  box-shadow: 0 20px 52px #162d6917;
+  border-radius: 18px;
+}
+.panel input[type="range"] {
+  padding: 0;
+  border: 0;
+  accent-color: var(--blue);
+  margin-bottom: 24px;
+}
+.panel .split > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.panel .meter {
+  background: var(--blue);
+}
+.panel div:nth-child(even) > .meter {
+  background: #059669;
+}
+@media (max-width: 700px) {
+  .principles {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-block: 32px;
+  }
+  .principles > div {
+    padding-left: 40px;
+  }
+  .principles svg {
+    float: left;
+    margin-left: -40px;
+  }
+}
+body .strip .wrap {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+body .principles {
+  border-bottom: 1px solid var(--line);
+}
+@media (max-width: 960px) {
+  body .strip .wrap {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 370px) {
+  body .bar .actions .btn {
+    font-size: 11px;
+    line-height: 1.25;
+    max-width: 96px;
+  }
+}
+@media (min-width: 961px) {
+  .bar nav .mobile {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  .bar .actions > .btn:first-child {
+    display: inline-flex;
+  }
+}

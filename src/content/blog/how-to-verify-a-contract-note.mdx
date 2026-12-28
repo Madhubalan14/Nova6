@@ -1,0 +1,15 @@
+A contract note records executions and costs. Match it with your own order history and ledger before treating a number as profit.
+
+## Separate instructions from fills
+
+An order can generate multiple trades. A request to buy 100 shares may produce 60 at ₹80 and 40 at ₹81. Locate the security, side and executed quantities first. Ignore cancelled quantities when calculating the consideration.
+
+## Recreate the amount
+
+The two fills cost ₹4,800 and ₹3,240. The weighted average is ₹80.40 rather than the simple midpoint of ₹80.50. Add actual buy-side charges to ₹8,040 to estimate the debit. Keep rounding differences separate from unexplained charges.
+
+## Check the ledger
+
+A ledger may include more than this order. Group the day’s other trades and cash transfers before comparing totals. If an execution is unfamiliar, record its reference and contact the broker through an official channel. Do not wait for a monthly review to report suspicious activity.
+
+Continue with [Brokerage Calculator](/calculators/brokerage).

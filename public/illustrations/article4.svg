@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="380" fill="#ffd1bc"/>
+<circle cx="394" cy="198" r="145" fill="#ffab89" stroke="none" stroke-width="6"/>
+<path d="M163 380L398 179L265 380M386 380L440 184L483 380" fill="#fffdf5" stroke="#10254a" stroke-width="0"/>
+<g transform="translate(406 181) rotate(37) scale(1)">
+<path d="M-41 33Q-96 58 -92 113L-26 84M41 33Q96 58 92 113L26 84" fill="#4164fa" stroke="#10254a" stroke-width="6"/>
+<path d="M-24 89Q-29 129 0 166Q31 129 24 89Z" fill="#ffc458" stroke="#10254a" stroke-width="6"/>
+<path d="M-40 80Q-81 -51 0 -164Q81 -51 40 80Z" fill="#fffdf5" stroke="#10254a" stroke-width="6"/>
+<path d="M-36 -98Q-24 -135 0 -164Q24 -135 36 -98Z" fill="#ff8271" stroke="#10254a" stroke-width="6"/>
+<circle cx="0" cy="-29" r="31" fill="#4164fa" stroke="#10254a" stroke-width="6"/>
+<circle cx="-8" cy="-38" r="8" fill="#fffdf5" stroke="none" stroke-width="6"/>
+<rect x="-40" y="69" width="80" height="24" rx="10" fill="#10254a" stroke="#10254a" stroke-width="6"/>
+</g>
+<g transform="translate(202 124) rotate(0) scale(0.79)">
+<circle cx="0" cy="7" r="50" fill="#10254a" stroke="#10254a" stroke-width="6"/>
+<circle cx="0" cy="0" r="50" fill="#ffc458" stroke="#10254a" stroke-width="6"/>
+<circle cx="0" cy="0" r="40" fill="none" stroke="#df8829" stroke-width="3"/>
+<path d="M-16 -21H16M-16 -9H16M-12 -21C12 -21 11 4 -12 4L10 24" fill="none" stroke="#10254a" stroke-width="6"/>
+</g>
+<g transform="translate(599 250) rotate(0) scale(0.92)">
+<circle cx="0" cy="7" r="50" fill="#10254a" stroke="#10254a" stroke-width="6"/>
+<circle cx="0" cy="0" r="50" fill="#ffc458" stroke="#10254a" stroke-width="6"/>
+<circle cx="0" cy="0" r="40" fill="none" stroke="#df8829" stroke-width="3"/>
+<path d="M-16 -21H16M-16 -9H16M-12 -21C12 -21 11 4 -12 4L10 24" fill="none" stroke="#10254a" stroke-width="6"/>
+</g>
+<g transform="translate(342 48) rotate(0) scale(0.65)">
+<path d="M0 -30Q3 -3 26 0Q3 3 0 30Q-3 3 -26 0Q-3 -3 0 -30" fill="#fffdf5" stroke="#10254a" stroke-width="3"/>
+</g>
+<g transform="translate(657 110) rotate(0) scale(1)">
+<path d="M0 -30Q3 -3 26 0Q3 3 0 30Q-3 3 -26 0Q-3 -3 0 -30" fill="#fffdf5" stroke="#10254a" stroke-width="3"/>
+</g>
+</svg>

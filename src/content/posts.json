@@ -1,0 +1,351 @@
+[
+  {
+    "title": "What Is a Demat Account?",
+    "category": "Stock market basics",
+    "description": "A Demat account is the electronic record of securities you hold through a depository participant. Unlike a bank account, it records units of securities rather than a rupee balance.",
+    "slug": "what-is-a-demat-account",
+    "image": "/illustrations/article0.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "What Is a Demat Account?",
+    "headings": [
+      "After a purchase",
+      "What to check",
+      "Reconcile a month of holdings",
+      "Respond to an unfamiliar debit"
+    ],
+    "minutes": 2,
+    "references": [
+      "https://investor.sebi.gov.in/securities-howtoinvest.html",
+      "https://nsdl.co.in/about/dps.php"
+    ]
+  },
+  {
+    "title": "How Does the Indian Stock Market Work?",
+    "category": "Stock market basics",
+    "description": "In the primary market a company offers securities to investors. On a stock exchange, buyers and sellers can then trade listed shares with each other.",
+    "slug": "how-does-the-indian-stock-market-work",
+    "image": "/illustrations/article1.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "How Does the Indian Stock Market Work?",
+    "headings": [
+      "Following an order",
+      "What to check",
+      "Follow a price through the order book",
+      "Why the distinction matters"
+    ],
+    "minutes": 2,
+    "references": [
+      "https://investor.sebi.gov.in/securities-trading.html",
+      "https://investor.sebi.gov.in/securities-howtoinvest.html"
+    ]
+  },
+  {
+    "title": "Demat Account vs Trading Account",
+    "category": "Stock market basics",
+    "description": "A trading account is used to submit orders. A Demat account records the securities delivered to you. A linked bank account handles money.",
+    "slug": "demat-account-vs-trading-account",
+    "image": "/illustrations/article2.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "Demat Account vs Trading Account",
+    "headings": [
+      "Three different records",
+      "What to check",
+      "Match a partial purchase",
+      "When the records differ"
+    ],
+    "minutes": 2,
+    "references": [
+      "https://investor.sebi.gov.in/securities-howtoinvest.html",
+      "https://www.cdslindia.com/DP/dplist.aspx"
+    ]
+  },
+  {
+    "title": "How to Invest in Stocks for Beginners",
+    "category": "Investment education",
+    "description": "Start with the business rather than a price chart. Identify who pays the company, how it earns a margin and what could interrupt that income.",
+    "slug": "how-to-invest-in-stocks-for-beginners",
+    "image": "/illustrations/article3.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "How to Invest in Stocks for Beginners",
+    "headings": [
+      "Read two statements together",
+      "What to check",
+      "Test the cash story",
+      "Write a reason to reconsider"
+    ],
+    "minutes": 2,
+    "references": [
+      "https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf",
+      "https://investor.sebi.gov.in/securities-trading.html"
+    ]
+  },
+  {
+    "title": "What Is an IPO and How Does It Work?",
+    "category": "IPO education",
+    "description": "An initial public offering brings shares to public investors. Fresh issue proceeds go to the company, whereas an offer for sale pays the selling shareholders.",
+    "slug": "what-is-an-ipo-and-how-does-it-work",
+    "image": "/illustrations/article4.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "What Is an IPO and How Does It Work?",
+    "headings": [
+      "From bid to allotment",
+      "What to check",
+      "Follow the blocked money",
+      "Read beyond the subscription headline"
+    ],
+    "minutes": 2,
+    "references": [
+      "https://investor.sebi.gov.in/ipo_through_asba.html"
+    ]
+  },
+  {
+    "title": "SIP vs Lumpsum Investment",
+    "category": "Mutual fund guides",
+    "description": "A SIP spreads purchases across dates. A lump sum puts available money to work at one time. Neither changes the underlying risk of the fund.",
+    "slug": "sip-vs-lumpsum-investment",
+    "image": "/illustrations/article5.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "SIP vs Lumpsum Investment",
+    "headings": [
+      "How units accumulate",
+      "What to check",
+      "Compare the same ₹12,000",
+      "Make the comparison fair"
+    ],
+    "minutes": 2,
+    "references": [
+      "https://investor.sebi.gov.in/pdf/reference-material/ppt/Mutual-Fund-for-intermediate.pdf",
+      "https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf"
+    ]
+  },
+  {
+    "title": "What Are Exchange Traded Funds?",
+    "category": "Investment education",
+    "description": "An ETF holds a portfolio and trades on an exchange. Its market price may differ from the value of the underlying holdings.",
+    "slug": "what-are-exchange-traded-funds",
+    "image": "/illustrations/article6.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "What Are Exchange Traded Funds?",
+    "headings": [
+      "The cost of execution",
+      "What to check",
+      "Compare the executable prices",
+      "Separate fund costs from trading costs"
+    ],
+    "minutes": 2,
+    "references": [
+      "https://investor.sebi.gov.in/exchange_traded_fund.html"
+    ]
+  },
+  {
+    "title": "Intraday Trading vs Delivery Trading",
+    "category": "Trading concepts",
+    "description": "An intraday trade aims to close during the session. A delivery purchase results in securities being credited after settlement.",
+    "slug": "intraday-trading-vs-delivery-trading",
+    "image": "/illustrations/article7.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "Intraday Trading vs Delivery Trading",
+    "headings": [
+      "Different sources of risk",
+      "What to check",
+      "Run the same trade two ways",
+      "When the plan changes"
+    ],
+    "minutes": 1,
+    "references": [
+      "https://investor.sebi.gov.in/securities-trading.html",
+      "https://www.nseindia.com/invest/first-time-investor-stamp-duty-charges-taxes"
+    ]
+  },
+  {
+    "title": "Understanding Brokerage and Trading Charges",
+    "category": "Trading concepts",
+    "description": "Brokerage is the intermediary’s fee. Exchange charges, statutory levies and applicable depository charges can also affect the net result.",
+    "slug": "understanding-brokerage-and-trading-charges",
+    "image": "/illustrations/article8.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "Understanding Brokerage and Trading Charges",
+    "headings": [
+      "Calculate the round trip",
+      "What to check",
+      "Rebuild a contract note",
+      "Find a missing charge"
+    ],
+    "minutes": 2,
+    "references": [
+      "https://www.nseindia.com/invest/first-time-investor-stamp-duty-charges-taxes",
+      "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1740135808079.pdf"
+    ]
+  },
+  {
+    "title": "Understanding Risk in Futures and Options",
+    "category": "Risk management",
+    "description": "A futures position creates exposure to the underlying contract value, not merely the margin deposited. Options buyers and sellers have different obligations.",
+    "slug": "understanding-risk-in-futures-and-options",
+    "image": "/illustrations/article9.svg",
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "metaTitle": "Understanding Risk in Futures and Options",
+    "headings": [
+      "Measure exposure in units",
+      "What to check",
+      "Translate the quote into exposure",
+      "What the premium does not tell you"
+    ],
+    "minutes": 2,
+    "references": [
+      "https://investor.sebi.gov.in/understanding_derivatives.html"
+    ]
+  },
+  {
+    "slug": "how-to-read-a-consolidated-account-statement",
+    "title": "How to reconcile a consolidated account statement",
+    "category": "Stock market basics",
+    "description": "A consolidated statement can help you compare transactions across accounts without treating a change in market value as a transfer.",
+    "metaTitle": "How to reconcile a consolidated account statement",
+    "headings": [
+      "Check the coverage",
+      "Reconstruct one line",
+      "If something remains unexplained"
+    ],
+    "references": [
+      "https://www.cdslindia.com/CAS/FAQ.html",
+      "https://nsdl.co.in/downloadables/pdf/SEBI_Booklet_English.pdf"
+    ],
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "image": "/illustrations/article10.svg",
+    "minutes": 1
+  },
+  {
+    "slug": "bond-coupon-vs-yield",
+    "title": "Bond coupon vs yield: why the purchase price matters",
+    "category": "Investing",
+    "description": "A coupon is calculated on face value. The amount you pay can be quite different, changing the income you receive for every rupee invested.",
+    "metaTitle": "Bond coupon vs yield: why the purchase price matters",
+    "headings": [
+      "Start with the contract",
+      "Compare two purchase prices",
+      "Why maturity matters"
+    ],
+    "references": [
+      "https://investor.sebi.gov.in/understanding_bonds.html"
+    ],
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "image": "/illustrations/article11.svg",
+    "minutes": 2
+  },
+  {
+    "slug": "how-to-verify-a-contract-note",
+    "title": "How to verify a share trading contract note",
+    "category": "Trading",
+    "description": "A contract note records executions and costs. Match it with your own order history and ledger before treating a number as profit.",
+    "metaTitle": "How to verify a share trading contract note",
+    "headings": [
+      "Separate instructions from fills",
+      "Recreate the amount",
+      "Check the ledger"
+    ],
+    "references": [
+      "https://www.bseindia.com/downloads1/Common_Booklet_on_Securities_Market.pdf",
+      "https://www.nseindia.com/static/invest/first-time-investor-connect-to-nse"
+    ],
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "image": "/illustrations/article12.svg",
+    "minutes": 1
+  },
+  {
+    "slug": "how-to-compare-fund-holdings",
+    "title": "Do two mutual funds hold the same stocks?",
+    "category": "Investing",
+    "description": "Different scheme names can hide shared exposure. Compare portfolio disclosures for the same month and weight each holding by your own investment.",
+    "metaTitle": "Do two mutual funds hold the same stocks?",
+    "headings": [
+      "Use matching dates",
+      "Weight by amount invested",
+      "Look beyond a single name"
+    ],
+    "references": [
+      "https://investor.sebi.gov.in/pdf/reference-material/ppt/Mutual-Fund-for-intermediate.pdf"
+    ],
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "image": "/illustrations/article13.svg",
+    "minutes": 1
+  },
+  {
+    "slug": "limit-orders-and-partial-fills",
+    "title": "Limit orders and partial fills explained",
+    "category": "Trading",
+    "description": "A limit order controls the worst acceptable execution price but cannot guarantee that every unit will trade.",
+    "metaTitle": "Limit orders and partial fills explained",
+    "headings": [
+      "Read available quantity",
+      "Check before replacing",
+      "Keep a paper record"
+    ],
+    "references": [
+      "https://investor.sebi.gov.in/securities-trading.html"
+    ],
+    "status": "draft",
+    "author": "",
+    "reviewer": "",
+    "published": "",
+    "updated": "",
+    "image": "/illustrations/article14.svg",
+    "minutes": 1
+  }
+]

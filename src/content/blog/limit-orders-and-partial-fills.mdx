@@ -1,0 +1,15 @@
+A limit order controls the worst acceptable execution price but cannot guarantee that every unit will trade.
+
+## Read available quantity
+
+Imagine the lowest available offer is 12 shares at ₹500 and the next is 30 at ₹501. A buy limit of ₹500 for 20 shares can match up to 12 at the first price if those offers are still available. The remaining eight cannot execute at ₹501 under that limit.
+
+## Check before replacing
+
+The unfilled balance may remain open, expire or be cancelled depending on the instruction. A cancellation request can cross another execution. Check the final status and trade book before placing a replacement. Sending all 20 again could buy more than intended.
+
+## Keep a paper record
+
+Write down the requested quantity, executed quantity, average price and remaining quantity. A partial fill of 12 shares costs ₹6,000 before charges. If the remaining eight never execute, reconcile only the 12 against your contract note and settlement records.
+
+Continue with [Limit order](/glossary/limit-order).

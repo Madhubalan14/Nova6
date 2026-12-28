@@ -1,0 +1,116 @@
+{
+  "learn/investing": [
+    "What changes if the deadline moves?",
+    "For a ₹3 lakh goal with ₹60,000 saved, the gap is ₹2.4 lakh. Over 24 months that means ₹10,000 a month. Change the worksheet to 36 months and the monthly amount falls to ₹6,667. Neither calculation relies on market gains.",
+    "How much of two funds is really different?",
+    "Suppose you put ₹50,000 into each of two funds. One holds 12% in the same company that makes up 8% of the other. That leaves ₹6,000 + ₹4,000 in one company, or 10% of the combined portfolio. Repeat the calculation for other shared holdings."
+  ],
+  "learn/stock-market-basics": [
+    "An order is not a purchase",
+    "You place an order for 20 shares at a limit of ₹100. Only eight are available at that price. If eight fill, the trade value is ₹800 before charges. Check the status of the other 12 before placing another order."
+  ],
+  "learn/trading": [
+    "Keep a practice journal",
+    "Record an entry at ₹200, a planned exit at ₹196 and 25 shares. The planned loss is ₹100 before charges. If the exit fills at ₹194 instead, the loss becomes ₹150. Record the difference separately from fees."
+  ],
+  "learn": [
+    "Try a first lesson",
+    "Start with Stock Market Basics to follow an order. Then use Investment Education to calculate a savings gap. Finish with Trading Guides to see why an actual exit can cost more than planned."
+  ],
+  "invest": [
+    "Compare two ways to hold shares",
+    "Buying one company ties the outcome to that business. A broad equity fund spreads exposure across companies but still moves with the market. Compare the largest holdings and ongoing fees before judging how different two funds are."
+  ],
+  "invest/stocks": [
+    "Buying at two prices",
+    "Ten shares at ₹100 and five at ₹130 cost ₹1,650 in total. Dividing by 15 gives ₹110 per share before charges. A simple average of the two prices would incorrectly give ₹115."
+  ],
+  "invest/mutual-funds": [
+    "Read a fund allocation",
+    "A fund holding 65% in equities gives ₹13,000 of equity exposure on ₹20,000 invested at that allocation. Check the remaining 35% too. Cash and long-term bonds respond differently to changing interest rates."
+  ],
+  "invest/ipo": [
+    "Track the blocked amount",
+    "In a simplified bid for 20 shares at ₹150, ₹3,000 is blocked. If no shares are allotted, check that the block is released. A blocked balance alone does not confirm allotment."
+  ],
+  "invest/etf": [
+    "Measure the spread",
+    "With a bid of ₹99.80 and an ask of ₹100.20, buying and immediately selling 100 units at those quotes costs ₹40 before charges. This cost is separate from the fund expense ratio."
+  ],
+  "invest/bonds": [
+    "Coupon versus purchase price",
+    "A 7% annual coupon on ₹1,000 face value pays ₹70 a year if paid as agreed. At a purchase price of ₹1,050, the current yield is about 6.67%. Yield to maturity also considers repayment and timing."
+  ],
+  "trade": [
+    "Separate costs from price changes",
+    "A trade earns ₹80 before costs. If brokerage, taxes and other charges total ₹55 across both orders, the result is ₹25. Compare the contract note with the original estimate."
+  ],
+  "trade/intraday": [
+    "Find the break-even move",
+    "For 100 shares and ₹60 in total round-trip charges, a favourable move of ₹0.60 per share covers costs at those fills. A smaller move leaves a net loss."
+  ],
+  "trade/futures-and-options": [
+    "Translate points into rupees",
+    "For a hypothetical futures lot of 50 units, a 20-point move against the position costs ₹1,000 before fees. The margin deposit is not a limit on the loss."
+  ],
+  "trade/commodities": [
+    "Read the quotation unit",
+    "If a contract represents 100 kg and the price is quoted per kg, a ₹3 move changes the contract value by ₹300. Check the actual exchange specification before applying the multiplier."
+  ],
+  "trade/currency": [
+    "Check both sides of the exposure",
+    "A payment of USD 1,000 costs ₹500 more if the exchange rate rises by ₹0.50 per dollar. A contract with a different date or size may leave part of that change uncovered."
+  ],
+  "platforms": [
+    "Choose a workflow",
+    "For a quick balance check, compare the mobile allocation view with your statement. For a detailed review, use the larger web or desktop examples to compare chart intervals and order status side by side."
+  ],
+  "platforms/mobile": [
+    "Read the percentages",
+    "If equities account for 52% of a ₹1 lakh portfolio, the holding is worth ₹52,000. That percentage describes the current mix, not the return earned."
+  ],
+  "platforms/web": [
+    "Decode a candle",
+    "An interval opens at ₹100, reaches ₹108, falls to ₹96 and closes at ₹103. The body spans ₹100 to ₹103; the wicks reach ₹96 and ₹108. The candle does not tell you which extreme came first."
+  ],
+  "platforms/desktop": [
+    "Reconcile a partial fill",
+    "An order for 75 units shows 45 executed. Check the remaining 30 in the order book and the 45 in the trade book. The holdings view alone may not explain what is still pending."
+  ],
+  "platforms/api": [
+    "Handle a timeout",
+    "A missing acknowledgement does not mean an order failed. Match the original request to the provider’s order records before retrying. If the status is unclear, pause submissions and contact support."
+  ],
+  "pricing": [
+    "Compare total costs",
+    "Compare a hypothetical flat ₹15 per executed order with 0.05% of ₹20,000. The second is ₹10 for one execution. Repeat for the exit and add other charges. These are not Nova 6 rates."
+  ],
+  "about-us": [
+    "A quick tour",
+    "Use Invest to compare ownership and liquidity, Tools to test your assumptions and Learn to check unfamiliar terms. The portfolio graphics are examples, not a personal account statement."
+  ],
+  "leadership": [
+    "Check a contact before replying",
+    "If someone claims to represent the company, note their name, role and the entity they cite. Verify the entity independently and contact it through its published channel. A profile photo is not proof of authority."
+  ],
+  "support": [
+    "What to include in a support request",
+    "Describe the screen, approximate time and what you expected to happen. For example: “The calculator cleared my entries when I switched tabs on mobile.” Keep credentials and account documents out of the form."
+  ],
+  "contact-us": [
+    "Example enquiry",
+    "“I am comparing account charges. Where can I find the current signed tariff and the process for closing an account?” A specific question helps the team identify the document you need."
+  ],
+  "careers": [
+    "Describe one project",
+    "Explain the problem, your role and what changed. For a design project, describe one user task, how you tested it and what you improved. Remove confidential client information."
+  ],
+  "partner-with-us": [
+    "Outline a proposal",
+    "Describe your audience, proposed activity, responsibilities and how you would measure success. State whether money or personal information would change hands. Do not include customer lists."
+  ],
+  "open-demat-account": [
+    "Check the paperwork",
+    "Compare the legal name on the application with the tariff and account agreement. Mark the services you actually requested and keep a copy of the signed documents for future queries."
+  ]
+}

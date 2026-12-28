@@ -1,0 +1,10 @@
+node_modules
+.next
+.env*
+!.env.example
+test-results
+*.tsbuildinfo
+out/
+public/social.png
+public/illustrations/*.avif
+public/illustrations/*.webp

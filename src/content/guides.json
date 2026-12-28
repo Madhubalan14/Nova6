@@ -1,0 +1,691 @@
+{
+  "invest": {
+    "sections": [
+      [
+        "Choose by what you own",
+        "A share gives you an ownership interest; a bond gives you a claim on an issuer. Funds can hold either. An IPO describes how securities are offered, not a separate level of risk."
+      ],
+      [
+        "Compare liquidity",
+        "Ask how you would get your money back. Selling on an exchange needs a buyer; redeeming with a fund follows scheme rules. Neither guarantees the original amount."
+      ]
+    ],
+    "sources": ["start", "bond", "etf"]
+  },
+  "invest/stocks": {
+    "sections": [
+      [
+        "Read the order book",
+        "Suppose 20 shares are offered at ₹100 and another 30 at ₹102. Buying all 50 at those quotes would cost ₹5,060 before charges, an average of ₹101.20."
+      ],
+      [
+        "Control the purchase price",
+        "A ₹100 limit would leave 30 shares unfilled unless more sellers appeared. Check partial executions before replacing an order."
+      ]
+    ],
+    "sources": ["trading", "fees"]
+  },
+  "invest/mutual-funds": {
+    "sections": [
+      [
+        "Read the factsheet",
+        "Find the investment objective, benchmark and largest holdings. Compare a scheme with others in its own category, over the same period, using the same plan type."
+      ],
+      [
+        "Compare cash flows",
+        "A SIP describes a payment schedule, not a guarantee. Check what happens if you pause instalments or redeem units bought on different dates."
+      ]
+    ],
+    "sources": ["fund"]
+  },
+  "invest/ipo": {
+    "sections": [
+      [
+        "Follow an application",
+        "Check the price band and lot size in the offer document. A hypothetical 30-share lot at ₹200 requires ₹6,000 for one lot. Confirm the issue name and amount before authorising a block."
+      ],
+      [
+        "After bidding",
+        "Save the application reference. Check allotment with the registrar named in the prospectus. Contact the bank about an unreleased block rather than paying anyone to unlock it."
+      ]
+    ],
+    "sources": ["ipo"]
+  },
+  "invest/etf": {
+    "sections": [
+      [
+        "Compare price and value",
+        "If a basket is worth an indicative ₹100 per unit but the offer is ₹101, the quoted premium is 1%. Indicative values can lag, particularly when the underlying market is closed."
+      ],
+      [
+        "Look beyond the fund fee",
+        "Compare traded spreads at the size you intend to transact. Tracking difference measures the gap in returns over a period, not the cost of a particular order."
+      ]
+    ],
+    "sources": ["etf", "fund"]
+  },
+  "invest/bonds": {
+    "sections": [
+      [
+        "Separate income from yield",
+        "A ₹1,000 face-value bond with an annual 7% coupon pays ₹70 a year if the issuer performs. Buying at ₹950 changes the current yield to about 7.37%, not the coupon."
+      ],
+      [
+        "Check redemption terms",
+        "Yield to maturity also considers timing and repayment value. Read the credit rating rationale, security ranking and any right to redeem early."
+      ]
+    ],
+    "sources": ["bond"]
+  },
+  "trade": {
+    "sections": [
+      [
+        "Plan the exit first",
+        "Write down the unit, quantity, maximum intended loss and conditions for closing a trade. For a contract, translate a one-point move into rupees before comparing it with available funds."
+      ],
+      [
+        "Review the record",
+        "Compare the order acknowledgement, fill details and contract note. An open order is not a completed trade. A rejected exit can leave the original position in place."
+      ]
+    ],
+    "sources": ["trading", "risk"]
+  },
+  "trade/intraday": {
+    "sections": [
+      [
+        "Measure the round trip",
+        "Buying 80 shares at ₹250 and selling at ₹249 creates an ₹80 gross loss. Brokerage, levies and execution costs increase the loss."
+      ],
+      [
+        "If an order stalls",
+        "Check executed and pending quantities before sending a replacement. A trading halt or price band can prevent an intended exit."
+      ]
+    ],
+    "sources": ["trading", "fees"]
+  },
+  "trade/futures-and-options": {
+    "sections": [
+      [
+        "Compare obligations",
+        "A call gives its holder a right to buy; a put gives a right to sell, subject to contract terms. A futures contract instead binds both sides. Settlement may involve delivery."
+      ],
+      [
+        "Price the whole lot",
+        "A quoted premium of ₹12 for a hypothetical 75-unit lot costs ₹900 before charges. This is not the margin required to write that option."
+      ]
+    ],
+    "sources": ["risk"]
+  },
+  "trade/commodities": {
+    "sections": [
+      [
+        "Read the contract specification",
+        "Identify the grade, delivery centre, lot size and last trading day. Two contracts for the same commodity may use different units, so prices alone are not comparable."
+      ],
+      [
+        "Check settlement",
+        "Review the delivery period and any additional margin before expiry. Storage, transport and quality rules can matter if delivery is required."
+      ]
+    ],
+    "sources": ["risk"]
+  },
+  "trade/currency": {
+    "sections": [
+      [
+        "Match the exposure",
+        "A future payment in another currency can change in rupee value. A contract with a different expiry, currency or size may offset only part of the change."
+      ],
+      [
+        "Check permitted use",
+        "Confirm current eligibility with the authorised intermediary. Do not assume offshore products, advertised leverage or every currency pair are permitted in India."
+      ]
+    ],
+    "sources": ["risk", "support"]
+  },
+  "platforms": {
+    "sections": [
+      [
+        "Choose the right screen",
+        "A phone suits quick checks; a browser can place charts next to an order book. A desktop layout can separate open orders from completed trades. These are examples, not a software availability list."
+      ],
+      [
+        "Verify access",
+        "Start from the exchange’s approved application directory. Match the legal member name and publisher before installing anything."
+      ]
+    ],
+    "sources": ["support"]
+  },
+  "platforms/mobile": {
+    "sections": [
+      [
+        "Read the allocation view",
+        "In the illustration, equity is 52% of the portfolio. This is a share of total value, not a return. A mutual fund may itself own equities, so underlying exposure can differ."
+      ],
+      [
+        "Protect the device",
+        "Use a screen lock and install updates only from verified publishers. Hide sensitive notifications on the lock screen."
+      ]
+    ],
+    "sources": ["support"]
+  },
+  "platforms/web": {
+    "sections": [
+      [
+        "Read a candle",
+        "Each candle summarises an interval using open, high, low and close. Changing the interval changes the summary, even if the underlying trades are identical."
+      ],
+      [
+        "Before leaving a browser",
+        "Confirm outstanding orders, sign out and close shared sessions. Closing the chart does not cancel an order."
+      ]
+    ],
+    "sources": ["trading", "support"]
+  },
+  "platforms/desktop": {
+    "sections": [
+      [
+        "Organise the workspace",
+        "Separate research, orders and holdings. Match instrument, expiry and exchange across windows before comparing quotes. Use timestamps to spot a stale feed."
+      ],
+      [
+        "Recover from interruption",
+        "After reconnecting, reconcile open orders and fills before sending another instruction. Record any discrepancy for support."
+      ]
+    ],
+    "sources": ["support", "trading"]
+  },
+  "platforms/api": {
+    "sections": [
+      [
+        "Questions for a provider",
+        "Ask about approved access, permissions, session expiry, rate limits and test environments. Read-only market data and order access are different permissions."
+      ],
+      [
+        "Plan for ambiguous responses",
+        "A timeout may occur after an instruction was accepted. Reconcile its reference against the official order record before considering a retry. Never put access tokens in an enquiry."
+      ]
+    ],
+    "sources": ["support", "risk"]
+  },
+  "calculators": {
+    "sections": [
+      [
+        "Match the question to the tool",
+        "Use SIP for regular contributions, lumpsum for a single deposit and CAGR for two values without intervening flows. Stock average weights each purchase by shares."
+      ],
+      [
+        "Check actual costs",
+        "Use the brokerage worksheet after a trade and the margin worksheet with a current statement. Both use your own figures rather than a broker tariff."
+      ]
+    ],
+    "sources": ["book", "fees"]
+  },
+  "calculators/sip": {
+    "sections": [
+      [
+        "Why payment timing matters",
+        "At zero growth, ₹5,000 a month for ten years is ₹6,00,000. At a positive rate the first instalment compounds for longer than the last."
+      ],
+      [
+        "Interpret the result",
+        "The model uses equal monthly periods and fixed growth. Actual purchase prices vary, and a missed instalment changes the invested amount."
+      ]
+    ],
+    "sources": ["fund"]
+  },
+  "calculators/lumpsum": {
+    "sections": [
+      [
+        "How growth compounds",
+        "At a hypothetical 8% a year, ₹10,000 becomes ₹10,800 after one year and ₹11,664 after two. Year two earns growth on the first year’s increase."
+      ],
+      [
+        "Read the value in context",
+        "The estimate is nominal. Compare it with the future cost of the goal, not just today’s price."
+      ]
+    ],
+    "sources": ["book"]
+  },
+  "calculators/cagr": {
+    "sections": [
+      [
+        "A smoothed rate",
+        "From ₹100 to ₹121 in two years, the annualised rate is 10%. The path could include a loss in the first year. CAGR does not measure volatility."
+      ],
+      [
+        "When not to use it",
+        "Deposits or withdrawals distort this comparison. For dated cash flows consider a money-weighted calculation such as XIRR."
+      ]
+    ],
+    "sources": ["book"]
+  },
+  "calculators/stock-average": {
+    "sections": [
+      [
+        "Weight by quantity",
+        "Buying 10 shares at ₹100 and 30 at ₹120 costs ₹4,600. Dividing by 40 shares gives ₹115, not the simple price average of ₹110."
+      ],
+      [
+        "Keep the records",
+        "Use consistent post-split quantities and prices. A blended cost is not a tax-lot record, and a lower average does not remove business risk."
+      ]
+    ],
+    "sources": ["trading"]
+  },
+  "calculators/brokerage": {
+    "sections": [
+      [
+        "Where to find the inputs",
+        "Use executed quantities and prices rather than pending orders. Read brokerage separately from exchange charges, applicable taxes, stamp duty and depository charges."
+      ],
+      [
+        "Avoid double counting",
+        "If you use an all-inclusive line item, do not add its components again. Reconcile the final amount with the ledger, including any charges posted separately."
+      ]
+    ],
+    "sources": ["fees", "charter"]
+  },
+  "calculators/margin": {
+    "sections": [
+      [
+        "Read the timestamp",
+        "Use the total required amount reported for the portfolio. Adding stand-alone contract margins may ignore offsets or extra requirements at expiry."
+      ],
+      [
+        "Understand a haircut",
+        "If a statement values collateral at ₹10,000 and applies a hypothetical 10% reduction, eligible value is ₹9,000. Do not apply a second reduction to an already adjusted figure."
+      ]
+    ],
+    "sources": ["risk"]
+  },
+  "learn": {
+    "sections": [
+      [
+        "A three-part reading path",
+        "Start with the difference between an account and an order. Next compare shares, bonds and funds. Finally examine the impact of costs and leverage."
+      ],
+      [
+        "Test your understanding",
+        "Explain who holds your securities, where a trade is recorded and what you would do if an unfamiliar debit appeared. Follow the references below to check your answers."
+      ]
+    ],
+    "sources": ["learn", "book"]
+  },
+  "learn/stock-market-basics": {
+    "sections": [
+      [
+        "From order to settlement",
+        "Consider a limit order for 40 shares. If only 15 match, the trade record shows 15, not 40. The remainder may stay open or expire under the order conditions."
+      ],
+      [
+        "Your reconciliation checklist",
+        "Compare symbol, exchange, quantity, price and charges with your contract note. After settlement, compare the credited quantity with the depository statement."
+      ]
+    ],
+    "sources": ["start", "trading"]
+  },
+  "learn/investing": {
+    "sections": [
+      [
+        "Build a goal worksheet",
+        "Enter your target, the savings already set aside and the months left. Compare the monthly amount with what remains after essential expenses. If the gap is too large, try a later deadline or a smaller target."
+      ],
+      [
+        "Look for overlap",
+        "Review the largest holdings of two funds. Different names may disguise similar exposure to the same companies or sectors."
+      ]
+    ],
+    "sources": ["fund", "book"]
+  },
+  "learn/trading": {
+    "sections": [
+      [
+        "Practice with a paper record",
+        "Record the expected fill, actual fill and final charges for a hypothetical trade. A ₹0.50 difference across 200 shares changes the result by ₹100 before fees."
+      ],
+      [
+        "Review risk separately",
+        "Compare the planned loss with a scenario where the market gaps through the exit price. A stop is an instruction, not insurance."
+      ]
+    ],
+    "sources": ["risk", "trading"]
+  },
+  "about-us": {
+    "sections": [
+      [
+        "What you can do here",
+        "Compare investment types, work through calculations and check the official sources behind investor guidance. The illustrations use sample figures, not client balances."
+      ],
+      [
+        "Where this website stops",
+        "This site does not take orders, hold securities or process KYC. Verify the legal counterparty and permitted activities before following any account-opening invitation."
+      ]
+    ],
+    "sources": ["registry", "support"]
+  },
+  "leadership": {
+    "sections": [
+      [
+        "Who is accountable?",
+        "The legal entity’s directors, its compliance officer and its grievance officer have different responsibilities. A brand name alone does not establish who operates an account."
+      ],
+      [
+        "Verify a representative",
+        "Check the registered intermediary and use independently verified contact details to confirm a representative’s authority. No named Nova 6 leadership profiles have been verified."
+      ]
+    ],
+    "sources": ["registry", "support"]
+  },
+  "careers": {
+    "sections": [
+      [
+        "Introduce your work",
+        "For customer operations, describe how you resolved a difficult enquiry. For technology or design, share a public project and explain one accessibility or reliability decision. These are expressions of interest, not advertised vacancies."
+      ],
+      [
+        "Keep applications private",
+        "Include your area of interest, city and experience. Do not send identity documents, salary slips or confidential client material. Verify any offer independently before responding."
+      ]
+    ],
+    "sources": []
+  },
+  "partner-with-us": {
+    "sections": [
+      [
+        "Prepare a business introduction",
+        "Describe the markets you serve, your location, the services you propose and how customers would reach you. Do not include a customer list or individual financial details."
+      ],
+      [
+        "Before representing a brand",
+        "Confirm the principal intermediary, permitted activities and written terms. A submitted enquiry is not an appointment, exchange approval or permission to collect money."
+      ]
+    ],
+    "sources": ["registry", "charter"]
+  },
+  "support": {
+    "sections": [
+      [
+        "Account access or order issue?",
+        "For access problems, check the approved app directory and use recovery inside the verified portal. For a disputed trade, preserve the timestamp, order reference and contract note privately."
+      ],
+      [
+        "Independent investor help",
+        "SEBI’s investor helplines are 1800 266 7575 and 1800 22 7575. These are regulator services, not Nova 6 customer support or trading lines."
+      ]
+    ],
+    "sources": ["support", "dispute"]
+  },
+  "contact-us": {
+    "sections": [
+      [
+        "Choose the right enquiry",
+        "Use Account opening for process questions, Support for general help and Partnership for business proposals. Describe the question without account identifiers."
+      ],
+      [
+        "Urgent account concerns",
+        "This form cannot freeze a position or stop a transaction. Use the verified intermediary’s emergency channel immediately for suspected unauthorised activity."
+      ]
+    ],
+    "sources": ["support"]
+  },
+  "downloads": {
+    "sections": [
+      [
+        "Investor reading pack",
+        "Open the official PDFs below to review account rights, mutual fund terminology and financial planning. Use the PDF viewer’s download button to keep a copy."
+      ],
+      [
+        "Account-specific forms",
+        "Obtain mandates, closure requests and tariff sheets from the verified participant. Check its legal name and document version before signing."
+      ]
+    ],
+    "sources": ["charter", "book", "fund", "learn"]
+  },
+  "open-demat-account": {
+    "sections": [
+      [
+        "Prepare for an account application",
+        "Compare recurring and transaction fees, then verify the broker and depository participant separately. A trading account routes orders; a Demat account holds securities."
+      ],
+      [
+        "Documents and consent",
+        "A verified provider may request PAN, identity and address evidence, bank proof and additional information for certain segments. Review nominations and authorisations. Do not submit documents here."
+      ]
+    ],
+    "sources": ["start", "registry", "nsdl", "cdsl"]
+  },
+  "pricing": {
+    "sections": [
+      [
+        "Read the tariff in two parts",
+        "First identify recurring costs even if you never trade. Then compare a sample purchase and sale, including exchange fees, applicable taxes and depository debits."
+      ],
+      [
+        "Compare like with like",
+        "Check the segment, billing unit and minimum or cap. A per-order fee cannot be compared directly with a percentage unless you specify the order value and count."
+      ]
+    ],
+    "sources": ["fees", "charter"]
+  },
+  "privacy-policy": {
+    "sections": [
+      [
+        "Enquiry information",
+        "The development preview checks sample entries in the browser. It does not submit or save an enquiry. On a public contact page, opening an email link launches your own email application."
+      ],
+      [
+        "Device preferences and hosting",
+        "The theme switch stores a light or dark preference in your browser. Calculator inputs stay on the device. The site does not run analytics scripts. Hosting log retention and privacy contacts need review before release."
+      ]
+    ],
+    "sources": []
+  },
+  "terms-and-conditions": {
+    "sections": [
+      [
+        "Permitted use",
+        "Use the examples for personal education and comparison. Do not use enquiry forms to place orders, submit settlement instructions or send credentials. An email acknowledgement is not a trade confirmation."
+      ],
+      [
+        "External services",
+        "Check the destination and its terms before continuing. The verified provider’s agreement governs any account opened there, including eligibility, charges and dispute procedures."
+      ]
+    ],
+    "sources": ["charter"]
+  },
+  "disclaimer": {
+    "sections": [
+      [
+        "What the examples represent",
+        "The charts, example contracts and account values are illustrations. They are not live quotes, customer results or assurances about a platform. Calculators model assumptions you supply."
+      ],
+      [
+        "Before relying on information",
+        "Check the current offer document, contract specification or official circular. Consider professional advice appropriate to your circumstances for investment or tax decisions."
+      ]
+    ],
+    "sources": ["learn"]
+  },
+  "risk-disclosure": {
+    "sections": [
+      [
+        "Different ways to lose money",
+        "Equities can decline, a bond issuer may default and a thin market can make an exit costly. A fund can still be concentrated even when it holds many securities."
+      ],
+      [
+        "Leverage and settlement",
+        "A small adverse move on a large notional position can exhaust posted margin. Review exercise, delivery and funding obligations before entering a contract."
+      ]
+    ],
+    "sources": ["risk", "bond"]
+  },
+  "investor-charter": {
+    "sections": [
+      [
+        "Rights and records",
+        "Read the official charter for service standards and responsibilities. Keep the tariff, account agreement, contract notes and statements so a disputed amount can be traced."
+      ],
+      [
+        "If service falls short",
+        "Identify the responsible intermediary, raise a written complaint and retain the response. The linked SEBI charter is a public reference, not a declaration of Nova 6 membership."
+      ]
+    ],
+    "sources": ["charter", "dispute"]
+  },
+  "investor-grievance": {
+    "sections": [
+      [
+        "Start with the entity concerned",
+        "Use its designated grievance channel. State the event date, disputed amount and remedy requested. Keep the acknowledgement, reference number and reply."
+      ],
+      [
+        "Escalate through official channels",
+        "If the response is unsatisfactory, consult SCORES for eligible complaints. Review SMART ODR eligibility and the status of existing proceedings before initiating dispute resolution."
+      ]
+    ],
+    "sources": ["dispute", "scores", "odr"]
+  },
+  "investor-awareness": {
+    "sections": [
+      [
+        "Spot an impersonation attempt",
+        "A message promising a guaranteed return or asking for a payment to a personal account is a warning sign. Independently verify app publishers and official contact details."
+      ],
+      [
+        "Respond to an unfamiliar debit",
+        "Contact the verified broker or depository participant immediately. Secure your account, preserve alerts and report the issue through the official grievance process."
+      ]
+    ],
+    "sources": ["support", "registry", "dispute"]
+  },
+  "regulatory-disclosures": {
+    "sections": [
+      [
+        "Identify the contracting party",
+        "Match the legal name and registration identifier on account documents with the SEBI register. Verify the relevant exchange segment separately. A brand or domain is not proof of registration."
+      ],
+      [
+        "Verify custody arrangements",
+        "Look up the depository participant in the NSDL or CDSL directory. Check its address and service contact against the paperwork before signing."
+      ]
+    ],
+    "sources": ["registry", "nsdl", "cdsl"]
+  },
+  "policies": {
+    "sections": [
+      [
+        "Before activating an account",
+        "Request the risk management policy, tariff, handling of unpaid securities and rules for inactive accounts. Ask how changes are communicated and when restrictions take effect."
+      ],
+      [
+        "When closing an account",
+        "Check outstanding balances, open positions, pending settlements and holdings transfers. Obtain a dated acknowledgement and retain the final statement."
+      ]
+    ],
+    "sources": ["charter", "start"]
+  },
+  "complaints": {
+    "sections": [
+      [
+        "Create a clear chronology",
+        "List what happened, when you noticed it, whom you contacted and what remains unresolved. Keep original supporting records and share them only through official channels."
+      ],
+      [
+        "Track the case",
+        "Save the ticket number and follow its status. A general website enquiry is not a formal complaint filing. No verified Nova 6 complaint counts are available; missing figures do not mean zero."
+      ]
+    ],
+    "sources": ["scores", "dispute", "odr"]
+  },
+  "important-links": {
+    "sections": [
+      [
+        "Verify before transferring money",
+        "Use the broker register for the intermediary and the participant directories for custody. Confirm official mobile applications through SEBI’s support directory."
+      ],
+      [
+        "Need to raise a concern?",
+        "Use the complaint tracker for eligible grievances and read the online dispute resolution process before opening proceedings."
+      ]
+    ],
+    "sources": ["registry", "nsdl", "cdsl", "support", "scores", "odr", "learn"]
+  },
+  "vision-and-mission": {
+    "sections": [
+      [
+        "Vision: decisions people can explain",
+        "A reader should be able to name what they own, identify a way they could lose money and explain what it costs to exit. These are design objectives, not claims about investment outcomes."
+      ],
+      [
+        "Mission: make comparisons reproducible",
+        "Show assumptions beside a result, separate sample data from account records and link readers to the original regulator or exchange material. Test this approach with the goal worksheet."
+      ]
+    ],
+    "sources": ["learn"]
+  },
+  "trade/equity": {
+    "sections": [
+      [
+        "Choose what the order controls",
+        "A limit sets the highest purchase price or lowest sale price you accept. Execution may be partial or may not occur. A market order favours execution but can fill at several different prices."
+      ],
+      [
+        "Reconcile price and quantity",
+        "If 20 shares fill at ₹102 and 30 at ₹103, the total before charges is ₹5,130. Divide by 50 to check the average of ₹102.60. Compare each fill with the trade book and the contract note."
+      ]
+    ],
+    "sources": ["trading"]
+  },
+  "pricing/brokerage": {
+    "sections": [
+      [
+        "Find the billing unit",
+        "Check whether the tariff charges per executed order, per lot or by turnover. Splitting an order can affect the cost. Identify minimums and caps before comparing quotes."
+      ],
+      [
+        "Read both sides",
+        "If a hypothetical tariff charges ₹12 on entry and ₹12 on exit, the combined brokerage is ₹24. This excludes other costs. Enter each side separately in the brokerage worksheet."
+      ]
+    ],
+    "sources": ["fees"]
+  },
+  "pricing/account-opening": {
+    "sections": [
+      [
+        "Ask for the first-year total",
+        "List setup, maintenance and optional subscriptions in separate columns. Check when any introductory waiver ends and what the renewal price will be."
+      ],
+      [
+        "Run a quiet-year comparison",
+        "Recalculate with no trades. A difference between this amount and zero is a cost of keeping the account or its optional services, not a transaction fee."
+      ]
+    ],
+    "sources": ["start"]
+  },
+  "pricing/other": {
+    "sections": [
+      [
+        "Match documents by date",
+        "Compare the contract note against the funds ledger. A depository charge may appear separately. Do not add it twice when reconciling the net amount."
+      ],
+      [
+        "Check changes before reusing a worksheet",
+        "Keep the date, exchange, product and transaction side with each rate. Recheck current exchange material and the applicable tariff before reusing past charges."
+      ]
+    ],
+    "sources": ["fees"]
+  },
+  "calculators/compound-interest": {
+    "sections": [
+      [
+        "How often is interest credited?",
+        "At 10% per year compounded twice, ₹100 becomes ₹105 after six months and ₹110.25 after a year. The second credit includes ₹0.25 earned on the first credit."
+      ],
+      [
+        "Keep assumptions comparable",
+        "Compare the same principal and term. An effective annual yield already includes compounding; using it as a nominal rate with multiple periods would count that effect twice."
+      ]
+    ],
+    "sources": ["book"]
+  }
+}

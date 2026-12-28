@@ -1,0 +1,68 @@
+{
+  "start": [
+    "SEBI · Opening investment accounts",
+    "https://investor.sebi.gov.in/securities-howtoinvest.html"
+  ],
+  "trading": [
+    "SEBI · Trading and settlement",
+    "https://investor.sebi.gov.in/securities-trading.html"
+  ],
+  "ipo": [
+    "SEBI · IPO applications through ASBA",
+    "https://investor.sebi.gov.in/ipo_through_asba.html"
+  ],
+  "fund": [
+    "SEBI · Mutual funds guide (PDF)",
+    "https://investor.sebi.gov.in/pdf/reference-material/ppt/Mutual-Fund-for-intermediate.pdf"
+  ],
+  "bond": [
+    "SEBI · Understanding bonds",
+    "https://investor.sebi.gov.in/understanding_bonds.html"
+  ],
+  "etf": [
+    "SEBI · Exchange traded funds",
+    "https://investor.sebi.gov.in/exchange_traded_fund.html"
+  ],
+  "risk": [
+    "SEBI · Understanding derivatives",
+    "https://investor.sebi.gov.in/understanding_derivatives.html"
+  ],
+  "support": [
+    "SEBI · Helplines and verified app directories",
+    "https://investor.sebi.gov.in/Investor-support.html"
+  ],
+  "registry": [
+    "SEBI · Equity broker register",
+    "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=30"
+  ],
+  "charter": [
+    "SEBI · Stock broker investor charter (PDF)",
+    "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1740135808079.pdf"
+  ],
+  "dispute": [
+    "SEBI · Resolving disputes",
+    "https://investor.sebi.gov.in/securities-resolvedispute.html"
+  ],
+  "fees": [
+    "NSE · Stamp duty and levies",
+    "https://www.nseindia.com/invest/first-time-investor-stamp-duty-charges-taxes"
+  ],
+  "book": [
+    "SEBI · Financial education booklet (PDF)",
+    "https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf"
+  ],
+  "scores": [
+    "SCORES · Lodge or track a complaint",
+    "https://scores.sebi.gov.in/"
+  ],
+  "odr": ["SMART ODR · Online dispute resolution", "https://smartodr.in/"],
+  "nsdl": ["NSDL · Participant directory", "https://nsdl.co.in/about/dps.php"],
+  "cdsl": [
+    "CDSL · Participant directory",
+    "https://www.cdslindia.com/DP/dplist.aspx"
+  ],
+  "learn": [
+    "SEBI · Investor education library",
+    "https://investor.sebi.gov.in/iematerial.html"
+  ]
+}

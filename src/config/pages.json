@@ -1,0 +1,354 @@
+[
+  [
+    "invest",
+    "Invest",
+    "Compare ways to own companies, lend to issuers or spread your money across a portfolio."
+  ],
+  [
+    "invest/stocks",
+    "Stocks",
+    "Own a share of a listed business. Read earnings alongside cash flow: reported profit does not always mean cash is available to shareholders.",
+    "Compare debt, margins and customer concentration across several years. A strong business can still be expensive at the price you pay."
+  ],
+  [
+    "invest/mutual-funds",
+    "Mutual Funds",
+    "Pool money with other investors in a professionally managed portfolio. The scheme mandate sets the boundaries for what it can hold.",
+    "Read the riskometer and expense ratio before comparing performance. Check exit loads and whether the fund overlaps with investments you already own."
+  ],
+  [
+    "invest/ipo",
+    "IPOs",
+    "Explore companies coming to the public market. An initial public offering may raise new capital or allow existing holders to sell.",
+    "Read the offer document for risks and use of proceeds. Apply through an eligible bank or intermediary, check the mandate and remember that allotment is not assured."
+  ],
+  [
+    "invest/etf",
+    "ETFs",
+    "Trade a basket of assets on an exchange. An index ETF seeks to track its benchmark rather than beat it.",
+    "Check tracking difference and the spread between bids and offers. A thin order book can make the execution price differ from the underlying portfolio value."
+  ],
+  [
+    "invest/bonds",
+    "Bonds",
+    "Lend to a government or business for a defined term. The issuer’s ability to repay matters as much as the coupon.",
+    "Compare yield to maturity rather than coupon alone. Rising interest rates can reduce resale prices, especially on longer maturities."
+  ],
+  [
+    "trade",
+    "Trade",
+    "Understand position size, settlement and the risks of leverage before choosing a market."
+  ],
+  [
+    "trade/intraday",
+    "Equity Intraday",
+    "Open and close a stock position within one trading session. A small price movement can be outweighed by costs on both orders.",
+    "Check square-off deadlines and consider what happens if liquidity disappears. A stop order cannot guarantee the exit price."
+  ],
+  [
+    "trade/futures-and-options",
+    "Futures and Options",
+    "Futures create obligations; an option buyer pays for a right. Both contracts have an expiry and a defined lot size.",
+    "Calculate exposure per lot before comparing premiums. Writers can face substantial losses and additional margin calls. Check physical settlement obligations."
+  ],
+  [
+    "trade/commodities",
+    "Commodities",
+    "Commodity contracts reflect changes in supply, demand and inventories. Prices may also respond to currency movements.",
+    "Check the quotation unit, delivery location and tender period. Holding into delivery can create obligations beyond a cash payment."
+  ],
+  [
+    "trade/currency",
+    "Currency Derivatives",
+    "Currency contracts respond to the relative value of two currencies. Eligibility and permitted purposes depend on current rules.",
+    "Confirm applicable RBI and exchange requirements. Match contract size and maturity to the exposure; a mismatch can leave residual risk."
+  ],
+  [
+    "platforms",
+    "Platforms",
+    "Compare screen layouts for monitoring a watchlist and reviewing positions. Illustrations are design studies, not live software."
+  ],
+  [
+    "platforms/mobile",
+    "Mobile Trading",
+    "A compact view puts allocation and holdings first. On a small screen, check the instrument, quantity and order type separately before confirming."
+  ],
+  [
+    "platforms/web",
+    "Web Trading",
+    "A browser workspace can place a watchlist beside a chart. Confirm the exchange and time interval before comparing two prices."
+  ],
+  [
+    "platforms/desktop",
+    "Desktop Trading",
+    "A wider workspace makes room for multiple instruments. Keep order status visible to avoid repeating an instruction during a delay."
+  ],
+  [
+    "platforms/api",
+    "API Trading",
+    "An API connects software to a service. Review authorisation, rate limits and order reconciliation before considering automation. No trading API is provided here."
+  ],
+  [
+    "calculators",
+    "Tools",
+    "Estimate contributions, annualised growth and average purchase cost using your own assumptions."
+  ],
+  [
+    "calculators/sip",
+    "SIP Calculator",
+    "Estimate the future value of regular monthly contributions."
+  ],
+  [
+    "calculators/lumpsum",
+    "Lumpsum Calculator",
+    "Explore annual compounding on a single investment."
+  ],
+  [
+    "calculators/cagr",
+    "CAGR Calculator",
+    "Find the annual rate connecting two values without intervening cash flows."
+  ],
+  [
+    "calculators/stock-average",
+    "Stock Average Calculator",
+    "Calculate the weighted cost per share across two purchases."
+  ],
+  [
+    "calculators/brokerage",
+    "Brokerage Calculator",
+    "Check the net result of an equity trade using your actual brokerage and charges. Automatic Nova 6 tariff estimates are unavailable."
+  ],
+  [
+    "calculators/margin",
+    "Margin Calculator",
+    "Compare the margin required by your provider with your eligible funds. This worksheet does not calculate live exchange requirements."
+  ],
+  [
+    "learn",
+    "Knowledge Centre",
+    "Start with how accounts work, then explore investing strategies and trading risk."
+  ],
+  [
+    "learn/stock-market-basics",
+    "Stock Market Basics",
+    "A broker routes an order to an exchange. When compatible orders match, clearing determines obligations and settlement transfers funds and securities. Check your contract note against your order history."
+  ],
+  [
+    "learn/investing",
+    "Investment Education",
+    "Work backwards from a goal. Separate near-term spending from longer-term capital, then compare liquidity, diversification and fees. Revisit the mix when your time horizon changes."
+  ],
+  [
+    "learn/trading",
+    "Trading Guides",
+    "Write down entry conditions, maximum exposure and an exit plan before placing an order. Review actual fills against planned prices to understand slippage."
+  ],
+  [
+    "blog",
+    "Blog",
+    "Read practical explanations of Indian markets, account types, costs and investment risk."
+  ],
+  [
+    "glossary",
+    "Glossary",
+    "Look up terms used in order books, fund disclosures and portfolio statements."
+  ],
+  [
+    "glossary/nav",
+    "Net asset value",
+    "A fund’s assets less liabilities divided by units outstanding. A lower NAV does not make a fund cheaper relative to its portfolio."
+  ],
+  [
+    "glossary/spread",
+    "Bid–ask spread",
+    "The difference between the highest bid and lowest offer. At ₹99 and ₹101 the spread is ₹2, a cost to consider when trading immediately."
+  ],
+  [
+    "glossary/lot-size",
+    "Lot size",
+    "The number of underlying units represented by a contract. Multiply the quoted price by the lot size to understand notional exposure."
+  ],
+  [
+    "faqs",
+    "FAQs",
+    "Common questions about Indian securities accounts, costs and investor protection."
+  ],
+  [
+    "about-us",
+    "Our Company",
+    "Nova 6 brings market education, investment comparisons and planning tools together for Indian investors. Explore how the numbers work before making a decision."
+  ],
+  [
+    "leadership",
+    "Leadership",
+    "Understand the responsibilities behind a financial services brand and check who is authorised to act on its behalf."
+  ],
+  [
+    "careers",
+    "Careers",
+    "Interested in making financial information easier to understand? Tell us about your area of expertise and the kind of role you’re looking for. Never pay a recruitment fee."
+  ],
+  [
+    "partner-with-us",
+    "Partner With Us",
+    "Tell us about your business, location and proposed relationship. An enquiry does not authorise solicitation, advice or collection of client funds."
+  ],
+  [
+    "contact-us",
+    "Contact Us",
+    "Include the topic and the question you need answered. Do not include identity documents, account numbers or credentials."
+  ],
+  [
+    "support",
+    "Support",
+    "For an account access problem, describe the screen and error without sharing credentials. For a disputed transaction, retain the contract note and use the grievance channel."
+  ],
+  [
+    "downloads",
+    "Downloads",
+    "Download public investor guides and the stock broker charter directly from SEBI. These resources are not Nova 6 account forms."
+  ],
+  [
+    "open-demat-account",
+    "Open Demat Account",
+    "A Demat account holds securities electronically. Review the tariff and account terms before using a verified onboarding portal."
+  ],
+  [
+    "pricing",
+    "Pricing",
+    "Compare recurring account costs with charges that depend on trading activity. Check taxes and exchange fees separately."
+  ],
+  [
+    "privacy-policy",
+    "Privacy Policy",
+    "Learn what stays in your browser, how the theme preference is remembered and what happens when you use an external contact link."
+  ],
+  [
+    "terms-and-conditions",
+    "Terms and Conditions",
+    "These tools provide illustrations, not executable quotes. External portals have separate terms. Review the applicable client agreement before opening an account."
+  ],
+  [
+    "disclaimer",
+    "Disclaimer",
+    "Educational examples do not consider your objectives or financial circumstances. They are not research recommendations or invitations to buy or sell."
+  ],
+  [
+    "risk-disclosure",
+    "Risk Disclosure",
+    "Market prices can fall and orders may not execute at the expected price. Leverage magnifies losses and may require additional funds at short notice."
+  ],
+  [
+    "investor-charter",
+    "Investor Charter",
+    "Investors should receive clear charges and transaction records. Keep contact information current and reconcile statements. The applicable official charter requires entity confirmation."
+  ],
+  [
+    "investor-grievance",
+    "Investor Grievance",
+    "First raise the issue with the intermediary and retain the acknowledgement. If unresolved, check eligibility for SEBI SCORES and the applicable dispute resolution process."
+  ],
+  [
+    "investor-awareness",
+    "Investor Awareness",
+    "Verify registration independently. Never share an OTP or grant remote access to your device. Compare exchange alerts against your transactions."
+  ],
+  [
+    "regulatory-disclosures",
+    "Regulatory Disclosures",
+    "Check the legal name, registration category and permitted segments against official directories before transferring funds."
+  ],
+  [
+    "policies",
+    "Policies",
+    "Ask for the current risk management, account closure and inactive account policies. Check how notices are delivered and when changes take effect."
+  ],
+  [
+    "complaints",
+    "Complaints",
+    "Record the date, instrument and nature of the issue. Keep correspondence and reference numbers for escalation. Complaint statistics require approved reporting data."
+  ],
+  [
+    "important-links",
+    "Important Links",
+    "Use official sources to verify intermediary details, read market notices and locate investor assistance."
+  ],
+  [
+    "glossary/asba",
+    "ASBA",
+    "Application Supported by Blocked Amount keeps the application funds in your bank account under a block. Only the amount needed for allotment is debited.",
+    "A block is not an allotment. Use the bank reference when following up on the release of unneeded funds."
+  ],
+  [
+    "glossary/isin",
+    "ISIN",
+    "An International Securities Identification Number identifies a particular security. Match this code on your statement rather than relying on a short trading symbol.",
+    "Different securities from one issuer can have distinct codes. Check the instrument and series before requesting a transfer."
+  ],
+  [
+    "glossary/contract-note",
+    "Contract note",
+    "A broker-issued trade record showing executed transactions and associated charges. It is not the same as a screenshot of an order being submitted.",
+    "Check trade date, exchange, price and executed quantity. Compare net amounts with the funds ledger."
+  ],
+  [
+    "glossary/expense-ratio",
+    "Expense ratio",
+    "A fund?s recurring operating expenses expressed annually as a share of its assets. These costs affect NAV rather than appearing as a separate bill for each investor.",
+    "Compare plans of the same scheme over the same period. Do not subtract fund expenses twice from published NAV-based returns."
+  ],
+  [
+    "glossary/limit-order",
+    "Limit order",
+    "A buy limit sets the most you will pay per unit. A sell limit sets the least you will accept. Execution is not guaranteed.",
+    "A buy limit of ?100 can execute at ?99 but not ?101. Only some units may fill if supply is limited."
+  ],
+  [
+    "glossary/margin",
+    "Margin",
+    "Funds or eligible collateral required to support an open position. It is not a fee and does not cap potential losses.",
+    "Margin requirements can rise when volatility increases. Compare the most recent requirement with adjusted eligible funds."
+  ],
+  [
+    "glossary/depository-participant",
+    "Depository participant",
+    "An intermediary through which investors access depository services, including holding securities electronically and obtaining account statements.",
+    "Verify its name in the depository directory and distinguish account servicing fees from trading brokerage."
+  ],
+  [
+    "glossary/cagr",
+    "Compound annual growth rate",
+    "The constant yearly growth rate that would connect a starting value to an ending value over a period without additional cash flows.",
+    "A move from ?100 to ?144 in two years is a CAGR of 20%. It does not show fluctuations during the period."
+  ],
+  [
+    "vision-and-mission",
+    "Vision and Mission",
+    "Our design goal is to help Indian investors check the numbers behind an investment decision before they commit money."
+  ],
+  [
+    "trade/equity",
+    "Equity Trading",
+    "Follow an equity order from a quote to an executed trade and compare the records for delivery and intraday transactions."
+  ],
+  [
+    "pricing/brokerage",
+    "Brokerage Charges",
+    "Compare flat fees and percentage-based brokerage for a matched buy and sell. Use the signed tariff for the applicable rate and cap."
+  ],
+  [
+    "pricing/account-opening",
+    "Account Opening Charges",
+    "Separate the one-time cost of opening an account from maintenance, optional services and charges for moving securities."
+  ],
+  [
+    "pricing/other",
+    "Other Trading Charges",
+    "Identify transaction levies, depository debits and optional service costs that can appear outside the brokerage line."
+  ],
+  [
+    "calculators/compound-interest",
+    "Compound Interest Calculator",
+    "Estimate how a starting balance changes with annual, half-yearly, quarterly, monthly or daily compounding at a fixed nominal rate."
+  ]
+]
