@@ -7,6 +7,6 @@ export default function manifest() {
     background_color: "#ffffff",
     start_url: "/",
     theme_color: "#081B33",
-    icons: [{ src: "/icon.svg", sizes: "any", type: "image/svg+xml" }],
+    icons: [{ src: "/nova6-logo.png", sizes: "768x768", type: "image/png" }],
   };
 }

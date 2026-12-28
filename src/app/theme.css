@@ -353,12 +353,10 @@ select {
 }
 .mega a:hover,
 .guide aside,
-.previewNotice,
 .mode:hover {
   background: var(--soft-blue);
 }
-body .guide aside a,
-.previewNotice {
+body .guide aside a {
   color: var(--blue);
 }
 body .guide aside a,

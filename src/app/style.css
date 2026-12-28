@@ -10,6 +10,14 @@
 html {
   scroll-padding-top: 100px;
 }
+@media (forced-colors: none) {
+  html {
+    scrollbar-width: none;
+  }
+  html::-webkit-scrollbar {
+    display: none;
+  }
+}
 body {
   font:
     16px/1.65 var(--body),
@@ -80,11 +88,32 @@ header button,
   position: relative;
 }
 .logo {
-  font: 800 29px var(--heading);
-  letter-spacing: -1.8px;
-  gap: 7px;
-  white-space: nowrap;
-  width: max-content;
+  flex: none;
+  width: 78px;
+  height: 66px;
+  border-radius: 6px;
+}
+.logo::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: url("/nova6-logo.png") center 52% / 118% auto no-repeat;
+  filter: var(--logo-filter, none);
+  mix-blend-mode: var(--logo-blend, multiply);
+}
+:root[data-mode="dark"] {
+  --logo-filter: invert(1) hue-rotate(180deg);
+  --logo-blend: screen;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-mode]) {
+    --logo-filter: invert(1) hue-rotate(180deg);
+    --logo-blend: screen;
+  }
+}
+footer .logo {
+  width: 112px;
+  height: 96px;
 }
 .bar nav {
   gap: clamp(15px, 1.8vw, 30px);
@@ -630,11 +659,8 @@ article .articles {
     gap: 8px;
   }
   .logo {
-    font-size: 23px;
-    gap: 4px;
-  }
-  .logo svg {
-    width: 25px;
+    width: 70px;
+    height: 60px;
   }
   .actions .btn {
     font-size: 12px;
@@ -728,15 +754,9 @@ article .articles {
   }
 }
 @media (max-width: 360px) {
-  .logo {
-    font-size: 20px;
-  }
   .actions .btn {
     font-size: 11px;
     padding: 0 7px;
-  }
-  .logo svg {
-    width: 20px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

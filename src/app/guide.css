@@ -252,11 +252,13 @@
   margin-bottom: 7px;
   font-weight: 700;
 }
-.previewNotice {
+body .previewNotice {
   padding: 14px 18px;
-  border-left: 3px solid #2457f5;
-  background: #eef4ff;
-  color: #183d76;
+  border: 1px solid light-dark(#b7caf9, #46638f);
+  border-radius: 10px;
+  background: light-dark(#eef4ff, transparent);
+  color: light-dark(#183d76, #d4e2ff);
+  overflow-wrap: anywhere;
 }
 .inner .panel small {
   margin-top: 16px;

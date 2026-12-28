@@ -110,7 +110,7 @@ function Home() {
               name: info.brand,
               alternateName: "Nova6",
               url: origin,
-              logo: origin + "/icon.svg",
+              logo: origin + "/nova6-logo.png",
             },
             {
               "@type": "WebSite",

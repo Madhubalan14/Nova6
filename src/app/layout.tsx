@@ -21,6 +21,7 @@ const mono = localFont({
   preload: false,
 });
 export const metadata = {
+  icons: { icon: "/nova6-logo.png", apple: "/nova6-logo.png" },
   metadataBase: new URL(origin),
   robots: { index: released, follow: released },
   verification: { google: process.env.GOOGLE_VERIFICATION },
@@ -28,15 +29,7 @@ export const metadata = {
 function Logo() {
   return (
     <StaticLink className="logo" href="/" aria-label="Nova 6">
-      <svg width="34" height="42" viewBox="0 0 40 48" aria-hidden>
-        <path
-          fill="none"
-          stroke="#2457f5"
-          strokeWidth="7"
-          d="M29 5C19 9 8 22 8 31a12 12 0 1 0 24 0a12 12 0 1 0-24 0"
-        />
-      </svg>
-      Nova 6
+      <span className="sr-only">Nova 6</span>
     </StaticLink>
   );
 }
