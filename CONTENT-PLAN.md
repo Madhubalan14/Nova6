@@ -1,5 +1,25 @@
 # Nova 6 editorial calendar
 
+## 90-day search plan • 1 January – 31 March 2027
+
+Each slot is for editing and review, not automatic publication. Attach sources, worked calculations, author and independent reviewer names, dates and compliance approval. Require a fluent reviewer for each translation. Update the existing target when intent overlaps. Do not create neighbourhood URLs.
+
+| Days | Audience and query | Deliverable and internal destination |
+|---|---|---|
+| 1–7 | India · Nova6 stock market | Check brand searches and explain an order from quote to settlement → /learn/stock-market-basics |
+| 8–14 | Chennai · savings goal | Compare rent and transport scenarios in /chennai → /learn/investing |
+| 15–21 | Tamil Nadu · டீமேட் கணக்கு | Tamil account statement walkthrough with terminology review → /ta/chennai |
+| 22–28 | India · equity investment | Compare delivery and short-term execution costs → /trade/equity |
+| 29–35 | Chennai · investor education events | Verify organiser, session language and venue → /chennai and /investor-awareness |
+| 36–42 | India · mutual fund investment | Compare overlapping holdings → /invest/mutual-funds and /calculators/sip |
+| 43–49 | Tamil Nadu · Tamil SIP calculator guide | Explain contribution timing in Tamil, link to /calculators/sip from /ta/chennai |
+| 50–56 | India · IPO investment | Walk through blocked funds and allotment → /invest/ipo |
+| 57–63 | Chennai · डीमैट शुल्क | Hindi comparison of two hypothetical tariffs → /hi/chennai |
+| 64–70 | India · intraday trading costs | Reconcile a round trip → /trade/intraday and /calculators/brokerage |
+| 71–77 | Tamil Nadu · investor support | Verify official grievance resources in both languages → /important-links |
+| 78–84 | India · futures and options risk | Explain contract exposure versus margin → /trade/futures-and-options |
+| 85–90 | Chennai, Tamil Nadu and India · Nova6 India | Compare indexed pages, queries, CTR and mobile vitals by language. Review gaps and refresh existing guides. |
+
 January–March 2027 • Review slots, not automatic publication dates. Each draft needs a named writer, independent reviewer, current source check, dates and explicit approval. Recheck source links and update examples quarterly.
 
 | Month | Week | Draft | Search target |

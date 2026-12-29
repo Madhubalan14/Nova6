@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import regions from "../src/content/regions.json" with { type: "json" };
 import pages from "../src/config/pages.json" with { type: "json" };
 import posts from "../src/content/posts.json" with { type: "json" };
 test("responsive home and interactions", async ({ page }) => {
@@ -46,6 +47,7 @@ test("route inventory, links and metadata", async ({ request }) => {
   const keys = [
     "",
     ...pages.map((r) => r[0]),
+    ...regions.map((r) => r.path),
     ...posts.map((p) => "blog/" + p.slug),
   ];
   const titles = new Set();

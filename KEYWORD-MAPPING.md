@@ -5,6 +5,9 @@ Includes review-only routes. Public scope comes from release configuration, not 
 | Path | Primary topic | Intent |
 |---|---|---|
 | / | Nova6 · Nova 6 India | Brand discovery |
+| /chennai | Nova6 Chennai · Nova Chennai investor education | Citywide financial education |
+| /ta/chennai | சென்னை பங்குச் சந்தை வழிகாட்டி | Tamil investor education |
+| /hi/chennai | चेन्नई शेयर बाज़ार मार्गदर्शिका | Hindi investor education |
 | /invest | Nova6 investments India | Learn |
 | /invest/stocks | share market investment basics | Learn |
 | /invest/mutual-funds | mutual fund investment guide India | Learn |

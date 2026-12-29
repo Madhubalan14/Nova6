@@ -1,4 +1,5 @@
 import rows from "./pages.json";
+import regions from "../content/regions.json";
 import data from "./compliance.json";
 import content from "../content/posts.json";
 export const preview =
@@ -33,10 +34,12 @@ export const posts = content.filter(
 );
 export const pages = [
   ...rows,
+  ...regions.map((r) => [r.path, r.title, r.description]),
   ...posts.map((p) => ["blog/" + p.slug, p.title, p.description]),
 ].filter(
   ([path]) =>
     preview ||
+    (!released && regions.some((r) => r.path === path)) ||
     (!released && educational.test(path)) ||
     (released &&
       (data.approvedRoutes as string[]).includes(path) &&
@@ -44,6 +47,19 @@ export const pages = [
     path.startsWith("blog/"),
 );
 export const find = (key: string) => pages.find(([path]) => key === path);
+export const indexable = (key: string) =>
+  process.env.NODE_ENV === "production" &&
+  (key === "" || Boolean(find(key))) &&
+  (released || (data.approvedRoutes as string[]).includes(key || "/"));
+export function alternatives(key: string) {
+  if (!regions.some((r) => r.path === key)) return;
+  const published = regions.filter((r) => indexable(r.path));
+  if (!indexable(key) || published.length < 2) return;
+  return Object.fromEntries([
+    ...published.map((r) => [r.language, origin + "/" + r.path]),
+    ...(indexable("chennai") ? [["x-default", origin + "/chennai"]] : []),
+  ]);
+}
 export const group = (key: string) =>
   pages.filter(([path]) => path.startsWith(key + "/"));
 export const menus = [
@@ -68,6 +84,7 @@ export const menus = [
           "learn/stock-market-basics",
           "learn/investing",
           "learn/trading",
+          "chennai",
           "faqs",
           "glossary",
         ]

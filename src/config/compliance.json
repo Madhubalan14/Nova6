@@ -3,6 +3,13 @@
   "legalName": "",
   "status": "",
   "address": "",
+  "publicOffice": {
+    "verified": false,
+    "streetAddress": "",
+    "addressLocality": "",
+    "addressRegion": "",
+    "postalCode": ""
+  },
   "CIN": "",
   "SEBI": "",
   "NSE": "",

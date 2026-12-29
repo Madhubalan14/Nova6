@@ -1,6 +1,10 @@
 import sharp from "sharp";
 import { readdir } from "node:fs/promises";
 const folder = "public/illustrations/";
+await sharp("public/nova6-logo.png")
+  .resize(320)
+  .webp({ quality: 90 })
+  .toFile("public/illustrations/logo.webp");
 for (const f of await readdir(folder)) {
   if (!/^article\d+\.svg$/.test(f)) continue;
   const base = sharp(folder + f, { density: 180 }).resize(800, 380);

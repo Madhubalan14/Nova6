@@ -1,16 +1,20 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import posts from "../src/content/posts.json" with { type: "json" };
+import config from "../src/config/compliance.json" with { type: "json" };
+import regions from "../src/content/regions.json" with { type: "json" };
 const origin = "https://nova6.in/",
   read = (f) => readFileSync("out/" + f, "utf8");
 const sitemap = read("sitemap.xml"),
   robots = read("robots.txt");
-assert(robots.includes(origin + "sitemap.xml"));
-assert(
-  robots.includes(
-    process.env.PUBLIC_RELEASE === "true" ? "Allow: /" : "Disallow: /",
-  ),
+assert.equal(
+  robots.includes(origin + "sitemap.xml"),
+  sitemap.includes("<loc>"),
 );
+assert(robots.includes("Allow: /") && !robots.includes("Disallow: /"));
+const release = process.env.PUBLIC_RELEASE === "true" && config.approved;
+const listed = (path) => config.approvedRoutes.includes(path || "/");
+const locales = regions.filter((r) => listed(r.path));
 assert(existsSync("out/404.html"));
 const urls = new Set(
   [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]),
@@ -29,19 +33,35 @@ for (const f of readdirSync("out", { recursive: true })) {
   const key = f.replaceAll("\\", "/").replace(/^(index)\.html$|\.html$/, "");
   const html = read(f),
     url = origin + key;
-  assert(urls.delete(url), url);
+  const allowed = listed(key) || (release && (!key || key.startsWith("blog/")));
+  assert.equal(urls.delete(url), allowed, url);
+  assert(
+    html.includes(
+      'name="google-site-verification" content="EHmHfvvX2RjOICOnC_BQfDG0OaFr9MsGxdxW_B3Fwd4"',
+    ),
+    url,
+  );
+  const region = regions.find((r) => r.path === key);
+  if (region) {
+    assert(html.includes('lang="' + region.language + '"'), url);
+    for (const other of regions) {
+      const alternate = new RegExp(
+        'hreflang="' + other.language + '" href="' + origin + other.path + '"',
+        "i",
+      );
+      assert.equal(
+        alternate.test(html),
+        allowed && locales.length > 1 && listed(other.path),
+        url,
+      );
+    }
+  }
+  if (!config.publicOffice.verified)
+    assert(!html.includes('"@type":"FinancialService"'), url);
   const directives = html.match(/<meta name="robots" content="([^"]+)"/)?.[1];
   assert(directives, url);
-  assert.equal(
-    directives.includes("noindex"),
-    process.env.PUBLIC_RELEASE !== "true",
-    url,
-  );
-  assert.equal(
-    directives.includes("nofollow"),
-    process.env.PUBLIC_RELEASE !== "true",
-    url,
-  );
+  assert.equal(directives.includes("noindex"), !allowed, url);
+  assert.equal(directives.includes("nofollow"), !allowed, url);
   assert.equal(
     new URL(html.match(/rel="canonical" href="([^"]+)"/)?.[1]).href,
     url,
@@ -83,4 +103,9 @@ for (const p of posts)
   if (p.status !== "published")
     assert(!existsSync("out/blog/" + p.slug + ".html"));
 assert(!existsSync("out/api/contact"));
-console.log({ pages: titles.size, links, schemas });
+console.log({
+  pages: titles.size,
+  links,
+  schemas,
+  indexedCandidates: (sitemap.match(/<loc>/g) || []).length,
+});

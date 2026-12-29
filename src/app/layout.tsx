@@ -24,8 +24,8 @@ const mono = localFont({
 export const metadata = {
   icons: { icon: "/nova6-logo.png", apple: "/nova6-logo.png" },
   metadataBase: new URL(origin),
-  robots: { index: released, follow: released },
-  verification: { google: process.env.GOOGLE_VERIFICATION },
+  robots: { index: false, follow: false },
+  verification: { google: "EHmHfvvX2RjOICOnC_BQfDG0OaFr9MsGxdxW_B3Fwd4" },
 };
 function Logo() {
   return (
@@ -35,6 +35,7 @@ function Logo() {
   );
 }
 export default function Layout({ children }: { children: React.ReactNode }) {
+  const { verified, ...address } = info.publicOffice;
   return (
     <html
       lang="en-IN"
@@ -57,22 +58,29 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           </div>
         </header>
         <main id="main">{children}</main>
-        {released && info.SEBI && (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "FinancialService",
-                name: info.brand,
-                legalName: info.legalName,
-                url: origin,
-                address: info.address,
-                identifier: info.SEBI,
-              }).replace(/</g, "\\u003c"),
-            }}
-          />
-        )}
+        {released &&
+          info.SEBI &&
+          verified &&
+          Object.values(address).every(Boolean) && (
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{
+                __html: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "FinancialService",
+                  name: info.brand,
+                  legalName: info.legalName,
+                  url: origin,
+                  address: {
+                    "@type": "PostalAddress",
+                    ...address,
+                    addressCountry: "IN",
+                  },
+                  identifier: info.SEBI,
+                }).replace(/</g, "\\u003c"),
+              }}
+            />
+          )}
         <footer>
           <div className="wrap">
             <div className="footTop">

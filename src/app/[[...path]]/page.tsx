@@ -1,6 +1,7 @@
 import StaticLink from "../../components/StaticLink";
 import { Journal, Share } from "../../components/Journal";
 import Guide from "../../components/Guide";
+import regions from "../../content/regions.json";
 import Portfolio from "../../components/Portfolio";
 import Goal from "../../components/Goal";
 import {
@@ -31,6 +32,8 @@ import {
 } from "lucide-react";
 import {
   find,
+  alternatives,
+  indexable,
   group,
   info,
   origin,
@@ -60,25 +63,40 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const key = (await params).path?.join("/") || "",
     post = posts.find((p) => "blog/" + p.slug === key);
+  const region = regions.find((r) => r.path === key);
+  const searchTitles: Record<string, string> = {
+    invest: "Equity investment, mutual funds and bonds in India",
+    trade: "Online stock trading in India: orders, costs and risk",
+    "invest/ipo": "IPO investment in India: applications and allotment",
+    "invest/mutual-funds": "Mutual fund investment in India: costs and risks",
+    "trade/intraday": "Intraday trading in India: costs and execution",
+    "trade/futures-and-options":
+      "Futures and options in India: exposure and settlement",
+    "learn/stock-market-basics": "How the stock market in India works",
+    "learn/investing": "Investment education: goals and portfolio overlap",
+    calculators: "Financial calculators for Indian investors",
+    "open-demat-account": "Demat account opening: documents and costs",
+  };
   const title = key
-      ? (post?.metaTitle || find(key)?.[1]) + " | Nova 6"
-      : "Nova 6 | Investing and trading in India",
+      ? (post?.metaTitle || searchTitles[key] || find(key)?.[1]) + " | Nova 6"
+      : "Nova6 | Stock Market, Investing & Trading Tools in India",
     description =
       find(key)?.[2] ||
-      "Explore investment options, market guides and financial calculators for Indian investors with Nova 6.",
+      "Explore Nova6 for Indian stock market education, investment insights, trading guides and financial calculators for investors across Chennai and India.",
     url = origin + "/" + key,
     images = ["/social.png"];
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, languages: alternatives(key) },
+    robots: { index: indexable(key), follow: indexable(key) },
     openGraph: {
       title,
       description,
       url,
       images,
       siteName: info.brand,
-      locale: "en_IN",
+      locale: region?.language.replace("-", "_") || "en_IN",
       type: post ? ("article" as const) : ("website" as const),
     },
     twitter: {
@@ -87,9 +105,6 @@ export async function generateMetadata({ params }: Props) {
       description,
       images,
     },
-    ...(post?.status === "draft"
-      ? { robots: { index: false, follow: false } }
-      : {}),
   };
 }
 function Home() {
@@ -107,6 +122,7 @@ function Home() {
           "@graph": [
             {
               "@type": "Organization",
+              "@id": origin + "/#organization",
               name: info.brand,
               alternateName: "Nova6",
               url: origin,
@@ -114,6 +130,8 @@ function Home() {
             },
             {
               "@type": "WebSite",
+              "@id": origin + "/#website",
+              publisher: { "@id": origin + "/#organization" },
               name: info.brand,
               alternateName: "Nova6",
               url: origin,
@@ -127,7 +145,10 @@ function Home() {
             Invest with <em>clarity.</em>
             <br /> Trade with <em>confidence.</em>
           </h1>
-          <p>Compare investments, understand risk and work out your costs.</p>
+          <p>
+            Explore India’s stock market, compare investments and work out your
+            costs.
+          </p>
           <div className="buttons">
             {!account && find("calculators") && (
               <StaticLink href="/calculators" className="btn">
@@ -316,6 +337,7 @@ export default async function Page({ params }: Props) {
   if (!key) return <Home />;
   const row = find(key);
   if (!row) notFound();
+  const region = regions.find((r) => r.path === key);
   const [, title, description, detail] = row,
     [root, slug] = path;
   const post = posts.find((p) => "blog/" + p.slug === key);
@@ -357,7 +379,7 @@ export default async function Page({ params }: Props) {
       } as Record<string, typeof Library>
     )[root] || Building2;
   return (
-    <section className="wrap inner" data-section={root}>
+    <section className="wrap inner" data-section={root} lang={region?.language}>
       <nav aria-label="Breadcrumb">
         {crumbs.map(([p, n], i) =>
           i === crumbs.length - 1 ? (
@@ -395,6 +417,67 @@ export default async function Page({ params }: Props) {
           <Icon className="topicArt" aria-hidden strokeWidth={1.2} />
         )}
       </div>
+      {region && (
+        <>
+          <nav aria-label="Languages" className="resources">
+            {regions.map((r) => (
+              <a
+                key={r.path}
+                href={"/" + r.path}
+                lang={r.language}
+                hrefLang={r.language}
+                aria-current={r.path === key ? "page" : undefined}
+              >
+                {r.label}
+              </a>
+            ))}
+          </nav>
+          <Json
+            data={{
+              "@type": "WebPage",
+              name: title,
+              url: origin + "/" + key,
+              inLanguage: region.language,
+              spatialCoverage: {
+                "@type": "City",
+                name: "Chennai",
+                containedInPlace: { "@type": "State", name: "Tamil Nadu" },
+              },
+              isPartOf: { "@id": origin + "/#website" },
+            }}
+          />
+          <div className="guide">
+            <div className="guideText">
+              {region.sections.map(([heading, body], i) => (
+                <div key={heading}>
+                  <span className="lessonNumber">0{i + 1}</span>
+                  <h2>{heading}</h2>
+                  <p>{body}</p>
+                </div>
+              ))}
+            </div>
+            <aside lang="en">
+              <h3>Investor resources</h3>
+              <a href="https://investor.sebi.gov.in/iematerial.html">
+                SEBI investor education <ExternalLink size={16} />
+              </a>
+              {[
+                "learn/investing",
+                "calculators/sip",
+                "calculators/brokerage",
+                "investor-awareness",
+                "learn/stock-market-basics",
+              ]
+                .filter(find)
+                .map((k) => (
+                  <a key={k} href={"/" + k}>
+                    {find(k)![1]} <CircleChevronRight size={17} />
+                  </a>
+                ))}
+            </aside>
+          </div>
+        </>
+      )}
       {detail && (
         <>
           <h2>Before you decide</h2>
@@ -420,7 +503,7 @@ export default async function Page({ params }: Props) {
             width={800}
             height={380}
             src={post.image.replace(".svg", ".webp")}
-            alt=""
+            alt={post.title + " — article illustration"}
           />
           <strong>On this page</strong>
           {post.headings.map((h, i) => (
@@ -488,7 +571,10 @@ export default async function Page({ params }: Props) {
               (slug === "desktop" ? "dashboard" : slug) +
               ".svg"
             }
-            alt="Illustrative platform layout"
+            alt={
+              title +
+              " sample interface showing market data and portfolio holdings"
+            }
           />
           <figcaption>Demo · Sample data</figcaption>
         </figure>
@@ -548,6 +634,7 @@ export default async function Page({ params }: Props) {
         {[
           "invest",
           "calculators/sip",
+          "chennai",
           "learn",
           "blog",
           "contact-us",
