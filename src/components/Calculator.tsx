@@ -58,7 +58,7 @@ export default function Calculator({
     base = kind === "sip" ? a * 12 * c : a,
     final = kind === "cagr" ? b : value;
   return (
-    <div className="panel">
+    <div className="panel" data-calculator={kind}>
       <div className="tabs">
         {choices
           .filter((k) => modes[k])
@@ -109,7 +109,6 @@ export default function Calculator({
                     value={v[i]}
                     onChange={(e) => {
                       change(v.map((s, j) => (j === i ? e.target.value : s)));
-                      document.dispatchEvent(new Event("calculate"));
                     }}
                   />
                 )}

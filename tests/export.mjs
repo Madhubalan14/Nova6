@@ -30,6 +30,18 @@ for (const f of readdirSync("out", { recursive: true })) {
   const html = read(f),
     url = origin + key;
   assert(urls.delete(url), url);
+  const directives = html.match(/<meta name="robots" content="([^"]+)"/)?.[1];
+  assert(directives, url);
+  assert.equal(
+    directives.includes("noindex"),
+    process.env.PUBLIC_RELEASE !== "true",
+    url,
+  );
+  assert.equal(
+    directives.includes("nofollow"),
+    process.env.PUBLIC_RELEASE !== "true",
+    url,
+  );
   assert.equal(
     new URL(html.match(/rel="canonical" href="([^"]+)"/)?.[1]).href,
     url,

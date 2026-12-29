@@ -13,7 +13,7 @@ export default function Goal() {
     +months > 0;
   const gap = Math.max(0, +target - +saved);
   return (
-    <div className="goal">
+    <div className="goal" data-calculator="goal">
       <h3>
         <Target /> Goal worksheet
       </h3>

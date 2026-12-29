@@ -38,7 +38,7 @@ export default function Worksheet({ margin }: { margin: boolean }) {
         ["Net result", gross - d - e - f],
       ];
   return (
-    <div className="panel">
+    <div className="panel" data-calculator={margin ? "margin" : "brokerage"}>
       <h2>{margin ? "Check a margin statement" : "Reconcile a share trade"}</h2>
       <p>
         {margin
@@ -56,7 +56,6 @@ export default function Worksheet({ margin }: { margin: boolean }) {
               value={values[i]}
               onChange={(event) => {
                 set(values.map((v, j) => (i === j ? event.target.value : v)));
-                document.dispatchEvent(new Event("calculate"));
               }}
             />
           </label>

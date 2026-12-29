@@ -475,7 +475,7 @@
       ],
       [
         "Device preferences and hosting",
-        "The theme switch stores a light or dark preference in your browser. Calculator inputs stay on the device. The site does not run analytics scripts. Hosting log retention and privacy contacts need review before release."
+        "Your browser remembers theme and analytics choices. Optional Google Analytics measures page visits, navigation, calculator use and enquiries after consent. Google processes device and cookie identifiers. Calculator amounts and form entries are not sent to analytics. Change your choice in the footer at any time."
       ]
     ],
     "sources": []

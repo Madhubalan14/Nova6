@@ -6,6 +6,7 @@ import "./journal.css";
 import { AtSign, MessagesSquare } from "lucide-react";
 import { find } from "../config/site";
 import Nav from "../components/Nav";
+import Analytics from "../components/Analytics";
 import { info, menus, pages, account, origin, released } from "../config/site";
 const body = localFont({
   src: "../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
@@ -125,6 +126,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               © {new Date().getFullYear()} {info.legalName || info.brand}. All
               rights reserved.
             </small>
+            {process.env.NODE_ENV === "production" && <Analytics />}
           </div>
         </footer>
       </body>
